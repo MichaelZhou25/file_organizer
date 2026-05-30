@@ -1,5 +1,6 @@
 from pathlib import Path
 import shutil
+import argparse
 
 
 def organize_folder(folder_path):
@@ -25,8 +26,28 @@ def organize_folder(folder_path):
 
             target_path = target_folder / item.name
 
+            if target_path.exists():
+                print(f"跳过: {item.name}，目标文件已存在")
+                continue
+
             print(f"移动: {item.name} -> {extension}/")
             shutil.move(str(item), str(target_path))
 
 
-organize_folder("test-files")
+def main():
+    parser = argparse.ArgumentParser(
+        description="按照文件后缀名整理文件夹里的文件"
+    )
+
+    parser.add_argument(
+        "folder",
+        help="要整理的文件夹路径"
+    )
+
+    args = parser.parse_args()
+
+    organize_folder(args.folder)
+
+
+if __name__ == "__main__":
+    main()
