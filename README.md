@@ -48,6 +48,16 @@ python organize.py D:\some-folder
 
 建议先用测试文件夹练习，不要一开始就整理真实下载目录。
 
+## 安装依赖
+
+本项目目前只使用 Python 标准库，不需要安装第三方依赖。
+
+如果以后添加了第三方库，可以运行：
+
+```powershell
+pip install -r requirements.txt
+```
+
 ## 查看帮助
 
 ```powershell
