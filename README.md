@@ -63,6 +63,23 @@ pip install -r requirements.txt
 ```powershell
 python organize.py --help
 ```
+## 创建虚拟环境
+
+建议为项目创建独立虚拟环境：
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+退出虚拟环境：
+
+```powershell
+deactivate
+```
+
+注意：`.venv/` 不需要提交到 Git，已经写在 `.gitignore` 中。
 
 ## 项目结构
 
