@@ -1,9 +1,15 @@
 .venv/
 __pycache__/
 *.pyc
+
 .git/
 .gitignore
+
 README.md
-*.log
+
+test-files/
+more-files/
 temp/
 tmp/
+
+*.log
